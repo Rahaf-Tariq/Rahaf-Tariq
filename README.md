@@ -1,16 +1,38 @@
-## Hi there 👋
+# Rahaf Muhammad Tariq
 
-<!--
-**Rahaf-Tariq/Rahaf-Tariq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**CS Student | Frontend Developer | Tech Enthusiast**
 
-Here are some ideas to get you started:
+I am passionate about technology and web development. I enjoy creating clean, responsive, and interactive web applications while exploring new tools and frameworks.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Tech Stack & Skills
+
+[![My Skills](https://skillicons.dev/icons?i=c,cpp,java,javascript,css,html,react,tailwindcss,nodejs,py,vite,flutter,vscode)](https://skillicons.dev)
+
+---
+
+## Currently Learning
+
+Focusing on advanced web technologies, improving frontend development skills, and building real-world projects.
+
+---
+
+## Personal Interests
+
+- Video editing and content creation  
+- Photography and image editing  
+- Exploring creative tools and design  
+
+---
+
+## Contact
+
+- Contact: [rahafkhan510@gmail.com](mailto:rahafkhan510@gmail.com)  
+
+---
+
+## About Me
+
+I enjoy merging technology and creativity whether it’s building websites, designing interfaces, or editing videos. My goal is to create projects that are both functional and visually appealing.
+
